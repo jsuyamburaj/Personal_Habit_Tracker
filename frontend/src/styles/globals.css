@@ -1,0 +1,160 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+:root {
+  --health-color: #EF4444;
+  --study-color: #3B82F6;
+  --work-color: #F59E0B;
+  --selfcare-color: #10B981;
+  --learning-color: #8B5CF6;
+}
+
+body {
+  background-color: #f8f9fa;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.dark-mode .card {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+.dark-mode .navbar {
+  background-color: #2d2d2d !important;
+  border-bottom: 1px solid #404040;
+}
+
+.dark-mode .modal-content {
+  background-color: #2d2d2d;
+  color: #ffffff;
+}
+
+.dark-mode .form-control {
+  background-color: #404040;
+  border-color: #555;
+  color: #ffffff;
+}
+
+.dark-mode .form-control:focus {
+  background-color: #404040;
+  color: #ffffff;
+}
+
+.dark-mode .list-group-item {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+.dark-mode .table {
+  color: #ffffff;
+}
+
+.dark-mode .text-muted {
+  color: #a0a0a0 !important;
+}
+
+.badge-health {
+  background-color: var(--health-color);
+  color: white;
+}
+
+.badge-study {
+  background-color: var(--study-color);
+  color: white;
+}
+
+.badge-work {
+  background-color: var(--work-color);
+  color: white;
+}
+
+.badge-selfcare {
+  background-color: var(--selfcare-color);
+  color: white;
+}
+
+.badge-learning {
+  background-color: var(--learning-color);
+  color: white;
+}
+
+.calendar-day {
+  min-height: 100px;
+  border: 1px solid #dee2e6;
+  padding: 5px;
+  transition: all 0.2s ease;
+}
+
+.calendar-day:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.calendar-day.completed {
+  background-color: rgba(40, 167, 69, 0.1);
+}
+
+.habit-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.streak-day {
+  transition: transform 0.2s ease;
+}
+
+.streak-day:hover {
+  transform: scale(1.1);
+}
+
+.achievement-badge {
+  transition: all 0.3s ease;
+}
+
+.achievement-badge:hover {
+  transform: translateY(-5px);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes confetti {
+  0% { transform: translateY(0) rotate(0); }
+  100% { transform: translateY(100vh) rotate(720deg); }
+}
+
+.confetti-piece {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  animation: confetti 3s ease-out forwards;
+}
+
+.progress-circle {
+  transform: rotate(-90deg);
+}
+
+.progress-circle .circle-bg {
+  stroke: #e5e7eb;
+}
+
+.progress-circle .circle {
+  stroke: #3b82f6;
+  transition: stroke-dasharray 0.3s ease;
+}

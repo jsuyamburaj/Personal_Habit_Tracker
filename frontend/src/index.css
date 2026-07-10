@@ -1,0 +1,105 @@
+/* Custom styles on top of Bootstrap */
+:root {
+  --health-color: #EF4444;
+  --study-color: #3B82F6;
+  --work-color: #F59E0B;
+  --selfcare-color: #10B981;
+  --learning-color: #8B5CF6;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.dark-mode .card {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+.dark-mode .navbar {
+  background-color: #2d2d2d !important;
+  border-bottom: 1px solid #404040;
+}
+
+.dark-mode .modal-content {
+  background-color: #2d2d2d;
+  color: #ffffff;
+}
+
+.dark-mode .form-control {
+  background-color: #404040;
+  border-color: #555;
+  color: #ffffff;
+}
+
+.dark-mode .form-control:focus {
+  background-color: #404040;
+  color: #ffffff;
+}
+
+.dark-mode .list-group-item {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+/* Category badges */
+.badge-health {
+  background-color: var(--health-color);
+  color: white;
+}
+
+.badge-study {
+  background-color: var(--study-color);
+  color: white;
+}
+
+.badge-work {
+  background-color: var(--work-color);
+  color: white;
+}
+
+.badge-selfcare {
+  background-color: var(--selfcare-color);
+  color: white;
+}
+
+.badge-learning {
+  background-color: var(--learning-color);
+  color: white;
+}
+
+/* Calendar styles */
+.calendar-day {
+  min-height: 100px;
+  border: 1px solid #dee2e6;
+  padding: 5px;
+}
+
+.calendar-day.completed {
+  background-color: rgba(40, 167, 69, 0.1);
+}
+
+.habit-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+/* Animation for confetti */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}

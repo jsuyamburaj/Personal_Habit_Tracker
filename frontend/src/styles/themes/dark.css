@@ -1,0 +1,11 @@
+.dark-mode {
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2d2d2d;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --border-color: #404040;
+  --card-bg: #2d2d2d;
+  --navbar-bg: #2d2d2d;
+  --input-bg: #404040;
+  --input-border: #555555;
+}

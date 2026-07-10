@@ -1,0 +1,64 @@
+.habit-card {
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.habit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.habit-card .habit-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.habit-card .habit-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.habit-card .habit-category {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.habit-card .habit-streak {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.habit-card .streak-badge {
+  background-color: #ffc107;
+  color: #000;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.habit-form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.habit-form .category-option {
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.habit-form .category-option:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+
+.habit-form .category-option.selected {
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 1px solid #3b82f6;
+}
